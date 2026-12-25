@@ -1,7 +1,7 @@
 ;;; config.el -*- lexical-binding: t; -*-
 
 ;;; for emergency debug
-(setq debug-on-error  nil) ; enable enter debugger if an error is signaled
+(setq debug-on-error  t) ; enable enter debugger if an error is signaled
 (setq debug-on-signal nil) ; requested to set by wl maintainer when email the bug on wanderlust
 (setq debug-on-quit   nil) ; enable interrupt C-g when Emacs is super slow.
 
@@ -96,7 +96,7 @@
 ;;     ;;(my-git-source-get "git@github.com:raxod502/straight.el.git" "straight/repos"))
 ;;     (message "execute the following command manually")
 ;;     (message "git clone git@github.com:raxod502/straight.el.git straight/repos/straight.el"))
-(require '.straight) ; call before "package" to succeed downloading on Emacs 27.0.50, Linux
+;;(require '.straight) ; call before "package" to succeed downloading on Emacs 27.0.50, Linux
 (require '.package)
 
 ;; emacs
@@ -309,3 +309,32 @@
 (require '.my-modus-themes)
 
 (provide 'init)
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(package-archives
+   '(("org" . "https://orgmode.org/elpa/")
+     ("melpa" . "https://melpa.org/packages/")
+     ("gnu" . "https://elpa.gnu.org/packages/")))
+ '(package-check-signature nil)
+ '(package-vc-selected-packages
+   '((instant-maximized-window :url
+			       "https://github.com/blue0513/instant-maximized-window")
+     (gemini-cli :url "https://github.com/linchen2chris/gemini-cli.el")
+     (eat :url "https://codeberg.org/akib/emacs-eat")
+     (ssl :url "https://github.com/wanderlust/wanderlust" :lisp-dir
+	  "utils")))
+ '(request-curl
+   (cond
+    ((eq system-type 'windows-nt)
+     (let ((curl "c:/winbin/curl-win64-mingw/bin/curl.exe"))
+       (if (executable-find curl) curl "curl")))
+    (t "curl"))))
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ )

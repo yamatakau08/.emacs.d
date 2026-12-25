@@ -1,6 +1,6 @@
 ;;; -*- lexical-binding: t; -*-
 (use-package instant-maximized-window
-  :straight (:host github :repo "blue0513/instant-maximized-window")
+  :vc (:url "https://github.com/blue0513/instant-maximized-window" :rev :newest)
   ;;:bind (("C-i" . window-temp-maximize)) ; Since C-i is assigned TAB, comment this line.
   )
 

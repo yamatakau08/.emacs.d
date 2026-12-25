@@ -9,7 +9,7 @@
 (use-package helm-jira
 
   ;; use my modified helm-jira
-  :straight (helm-jira :type git :flavor melpa :host github :repo "yamatakau08/helm-jira")
+  :vc (:url "https://github.com/yamatakau08/helm-jira" :rev :newest)
 
   :custom
   (helm-jira-url       company-jira-url) ; URL of your JIRA instance (should not end in a slash)

@@ -11,7 +11,7 @@
   ;;                                  vertico-repeat
   ;;                                  vertico-reverse))
 
-  :straight (:files (:defaults "extensions/*"))
+  :ensure t
 
   :custom
   (vertico-count 20)

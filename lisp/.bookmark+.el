@@ -2,7 +2,7 @@
 
 (use-package bookmark+
   ;;https://www.emacswiki.org/emacs/BookmarkPlus#h5o-35
-  :straight t
+  :vc (:url "https://github.com/emacsmirror/bookmark-plus" :rev :newest)
 
   :bind
   (:map bookmark-bmenu-mode-map

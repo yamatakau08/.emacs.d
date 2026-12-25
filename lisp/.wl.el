@@ -1,5 +1,8 @@
 ;;; -*- lexical-binding: t; -*-
 (use-package ssl
+  :vc (:url "https://github.com/wanderlust/wanderlust"
+       :lisp-dir "utils"
+       :rev :newest)
   :after wl ; without this, (file-missing "Cannot open load file" "No such file or directory" "ssl")
 
   :custom
@@ -28,15 +31,10 @@
   )
 
 (use-package wl
-  ;;:ensure wanderlust ; when t Error (use-package): Failed to install wl: Package ‘wl-’ is unavailable and replace with straight, no longer needed
+  :ensure wanderlust
 
+  ;; previously used straight to add "utils/*" in :files section for ssl.el:
   ;; https://github.com/raxod502/straight.el/issues/834#issuecomment-896938857
-  ;; check recipe M-x straigh-get-recipe Wanderlust, then add "utils/*" in :files section to use ssl.el in it
-  :straight (wanderlust :type git :flavor melpa :files
-			("utils/*" "doc/wl.texi" "doc/wl-ja.texi" "elmo/*.el" "wl/*.el" "etc/icons"
-			 (:exclude "elmo/elmo-database.el" "elmo/utf7.el" "wl/wl-dnd.el" "wl/wl-mule.el" "wl/wl-xmas.el")
-			 "wanderlust-pkg.el")
-			:host github :repo "wanderlust/wanderlust")
 
   :init
   ;; select correct email address when we _start_ writing a draft.
