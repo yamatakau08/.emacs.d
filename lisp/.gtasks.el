@@ -6,8 +6,10 @@
   :config
   (setq gtasks--redirect-uri "http://localhost")
 
-  (setopt gtasks-client-id (plist-get (car (auth-source-search :host "gtasks")) :client-id))
-  (setopt gtasks-client-secret (auth-source-pick-first-password :host "gtasks"))
+  (when-let* ((client-id (plist-get (car (auth-source-search :host "gtasks")) :client-id)))
+    (setopt gtasks-client-id client-id))
+  (when-let* ((client-secret (auth-source-pick-first-password :host "gtasks")))
+    (setopt gtasks-client-secret client-secret))
 
   )
 
