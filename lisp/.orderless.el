@@ -25,7 +25,7 @@
 			       '(orderless-literal orderless-regexp)))
 
   ;; https://github.com/oantolin/orderless#component-separator-regexp
-  (orderless-component-separator #'orderless-escapable-split-on-space) ; escpae space
+  (orderless-component-separator #'orderless-escapable-split) ; escpae space
 
   :config
   ;;(add-to-list 'completion-styles 'orderless) ; conao3 advice, see the comment :custom section
