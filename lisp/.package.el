@@ -23,18 +23,8 @@
 ;; gpg: no valid OpenPGP data found.
 (custom-set-variables '(package-check-signature nil))
 
-;; Unnecessary call on Emacs 27
-;; https://github.com/jkitchin/scimax/issues/194#issuecomment-380470596
-;; (if (< emacs-major-version 27)
-;;     (package-initialize))
-(package-initialize) ; but need to call, because when load minimal init.el on Emacs 28.5 on Windows have error without this.
-
-;; https://github.com/jkitchin/scimax/issues/194#issuecomment-385437906
-;;(with-eval-after-load 'package
-;;  (unless package--initialized
-;;    (package-initialize t)))
 (unless package--initialized
-    (package-initialize t))
+  (package-initialize))
 
 ;; install "use-package"
 ;; https://emacs.stackexchange.com/questions/39250/error-package-use-package-is-unavailable
@@ -48,7 +38,8 @@
   ;; set nil
   (setenv "HTTPS_PROXY" nil)
 
-  (package-refresh-contents) ; without this line, happen package-compute-transaction: Package ‘use-package-’ is unavailable
+  (unless package-archive-contents
+    (package-refresh-contents)) ; without this line, happen package-compute-transaction: Package ‘use-package-’ is unavailable
   (unless (package-installed-p 'use-package)
     (package-install 'use-package)))
 
@@ -56,7 +47,8 @@
   ;; set to nil to avoid miss match shell environment
   (setenv "HTTP_PROXY"  nil)
   (setenv "HTTPS_PROXY" nil)
-  (package-refresh-contents) ; without this line, happen package-compute-transaction: Package ‘use-package-’ is unavailable
+  (unless package-archive-contents
+    (package-refresh-contents)) ; without this line, happen package-compute-transaction: Package ‘use-package-’ is unavailable
   (unless (package-installed-p 'use-package)
     (package-install 'use-package)))
  )
