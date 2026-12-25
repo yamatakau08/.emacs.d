@@ -304,7 +304,7 @@
 ;; helm-M-x-execute-command: Renaming: Invalid argument, c:/yama/tmp1JWWLO, c:/yama/NUL
 ;; Package refresh done
 
-(emacs-init-time) ; not put out in Message bffer
+(message "Init time: %s" (emacs-init-time))
 
 (require '.my-modus-themes)
 
