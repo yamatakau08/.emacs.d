@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package whitespace
   :config
   (global-whitespace-mode t) ; should be in :config, in :init doesn't effect.

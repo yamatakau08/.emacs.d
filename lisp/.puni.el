@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; https://github.com/AmaiKinono/puni?tab=readme-ov-file#quick-start
 (use-package puni
   :ensure t

@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package nskk
   :disabled ; not use nskk
 

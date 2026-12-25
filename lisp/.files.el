@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package files
   :custom
   (make-backup-files nil) ; no backup files

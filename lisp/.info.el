@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package info
   :config
   ;; effect environment variable INFOPATH

@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (when (eq system-type 'darwin)
   ;; On Mac with JIS keyboard setting
   ;; To change type ¥ -> '\'

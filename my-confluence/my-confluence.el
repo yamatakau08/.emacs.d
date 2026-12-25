@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; About Confluence restapi
 ;; refer the followings.
 ;; example      https://developer.atlassian.com/server/confluence/confluence-rest-api-examples/

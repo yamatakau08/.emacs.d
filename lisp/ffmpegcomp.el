@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun ffmpegcomp (file)
   "compress movie file 1/2 to file_comp.mp4 using ffmpeg
 ffmpeg -i file.mp4 -crf 30 file_comp.mp4"

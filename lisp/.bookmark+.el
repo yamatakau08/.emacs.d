@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package bookmark+
   ;;https://www.emacswiki.org/emacs/BookmarkPlus#h5o-35
   :straight t

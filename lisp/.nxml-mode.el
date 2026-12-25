@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package nxml-mode
   :config
   (defun my-nxml-mode-hook ()

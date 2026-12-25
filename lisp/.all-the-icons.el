@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; You need to install fonts used by all-the-icons package
 ;;; git clone git@github.com:domtronn/all-the-icons.el.git
 ;;; go to the fonts directory under the git clone directory

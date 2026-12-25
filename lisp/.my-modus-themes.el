@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (load-theme 'misterioso)
 
 ;; the followings are all built in themes `consult-themes` can find

@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package cc-mode
   :custom
   (c-basic-offset 4)

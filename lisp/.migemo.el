@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package migemo
   ;; About migemo itself, refer http://0xcc.net/migemo/
   ;; get `cmigemo` on Windows from https://www.kaoriya.net/software/cmigemo/

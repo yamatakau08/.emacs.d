@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; export html to mke vertical line at both side of table
 ;; |/ | < | < | is need in table see the "Column Groups" in org.pdf
 ;; Though org.pdf describes specified the following attribute in org file, doesn't effect.

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package my-zenn
   :load-path "my-zenn"
   )

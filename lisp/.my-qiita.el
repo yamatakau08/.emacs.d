@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package my-qiita
   :load-path "my-qiita"
   )

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package ssl
   :after wl ; without this, (file-missing "Cannot open load file" "No such file or directory" "ssl")
 

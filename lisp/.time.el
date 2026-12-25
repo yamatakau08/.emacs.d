@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package time
   :custom
   (display-time-string-forms

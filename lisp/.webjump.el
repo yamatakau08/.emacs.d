@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package webjump
   :custom
   ;; refer webjump-sample-sites variable in webjump.el standrd library

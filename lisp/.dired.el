@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 ;; the following message appears when execute C-x C-f or dired to open directory on Mac
 ;; ls does not support --dired; see ‘dired-use-ls-dired’ for more details.
 

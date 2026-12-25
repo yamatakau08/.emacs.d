@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; https://gist.github.com/takaxp/e2929aed1c33fdff2e01a708fbd5fde8
 ;;;
 ;;; this function is made by takaxp for my request

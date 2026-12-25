@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package ansi-color
   :config
   (defun my-ansi-color-apply ()

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package my-confluence
   :load-path "my-confluence"
 

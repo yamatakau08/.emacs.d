@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package dired-subtree
   ;; https://github.com/Fuco1/dired-hacks/blob/master/README.md#dired-subtree
   :ensure t

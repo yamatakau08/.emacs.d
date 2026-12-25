@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (defun my-git-source-get (repository &optional destdir)
   "get source from arg specified git repsoitry url into ~/.emacs.d/repository-name/"
   (interactive)

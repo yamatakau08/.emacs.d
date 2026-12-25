@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 ;; https://myhobby20xx.hatenadiary.org/entry/20110309/1299641425
 (use-package shell
   :config

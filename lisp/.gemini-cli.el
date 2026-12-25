@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; for eat terminal backend:
 ;; (use-package eat :ensure t)
 (use-package eat

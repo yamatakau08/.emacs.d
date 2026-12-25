@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 ;; to avoid the following error message in company network on Emacs 27.0 ,Linux
 ;; in case, M-x pakage-refresh-contents
 ;; Importing package-keyring.gpg...done

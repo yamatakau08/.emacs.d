@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; ox-confluence is included in org-plus-contrib is ensurued installed in ./.org.el
 (use-package ox-confluence
   :config

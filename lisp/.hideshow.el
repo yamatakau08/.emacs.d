@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package hideshow
   :config
   ;; refer https://emacs-jp.slack.com/messages/C6T2T9H4G/

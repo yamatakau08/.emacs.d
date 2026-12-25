@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package skk
   :ensure ddskk
   :bind  (("C-x C-j" . skk-mode)

@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package tabbar
   :ensure t
   :init (tabbar-mode 1)

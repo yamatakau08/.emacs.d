@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package dired-posframe
   :ensure t
   :custom

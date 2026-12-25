@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package autoinsert
   :init
   (add-hook 'find-file-hooks 'auto-insert)

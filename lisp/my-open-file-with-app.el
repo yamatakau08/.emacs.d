@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun my-open-file-with-app (file-path &optional open-explore-dir)
   "open the file-path by application associated it's file suffix or Windows explore."
   ;; *important* Do not check file-exist-p, because return nil even if actual file exists

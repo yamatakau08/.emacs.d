@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (defun my-get-file-list-under-current-directory ()
   ;;
   ;; refer https://stackoverflow.com/questions/17164767/emacs-lisp-concise-way-to-get-directory-files-without-and

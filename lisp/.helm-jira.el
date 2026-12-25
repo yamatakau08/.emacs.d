@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;; Note
 ;; Since byte-compiled helm-jira.elc installed by package-install doesn't require cl,request packages,
 ;; it doesn't work.

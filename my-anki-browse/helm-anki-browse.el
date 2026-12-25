@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 ;;; helm-anki-browse.el
 
 ;; Copyright (C) 2020

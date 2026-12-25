@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package sgml-mode
   :config
   ;; refer https://emacs.stackexchange.com/a/31990

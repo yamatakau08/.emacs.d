@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package frame
   :if window-system
 

@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package thingatpt
   :config
   ;; add ' ' space and '　' zenkaku space, '\\' to get windows file path

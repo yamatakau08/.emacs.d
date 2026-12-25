@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package dired-x
   :custom
   ;; supress C-x C-j not to assign dired-jump

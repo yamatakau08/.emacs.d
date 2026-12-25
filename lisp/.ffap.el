@@ -1,3 +1,5 @@
+;;; -*- lexical-binding: t; -*-
+
 (use-package ffap
   :config
   ;; modify ffap-string-at-point-mode-alist 'file

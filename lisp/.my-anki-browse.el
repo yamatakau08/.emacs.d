@@ -1,3 +1,4 @@
+;;; -*- lexical-binding: t; -*-
 (use-package my-anki-browse
   :load-path "my-anki-browse"
   ;;:after google-translate
