@@ -27,6 +27,12 @@
   ;; https://github.com/oantolin/orderless#component-separator-regexp
   (orderless-component-separator #'orderless-escapable-split) ; escpae space
 
+  ;; Disable smart-case so matching is always case-insensitive:
+  ;; typing "Iron" should also match "iron-editor-2024".
+  ;; Case-sensitivity is then decided by completion-ignore-case,
+  ;; which is set in init.el.
+  (orderless-smart-case nil)
+  
   :config
   ;;(add-to-list 'completion-styles 'orderless) ; conao3 advice, see the comment :custom section
 

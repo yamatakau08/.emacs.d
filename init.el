@@ -116,7 +116,14 @@
   ;; Since that makes some packaes xref, my-plantuml... doesn't work," then have an error "No such file or directory, /bin/fish", set shell-file-name explicitly to /bin/bash.
   ;; After that, found dired-do-shell-command "tar zxvf" and eshell also doesn't work with the same reason.
   (shell-file-name "bash")
-  )
+
+  ;; Always case-insensitive completion: typing "Iron" should also
+  ;; match "iron-editor-2024" in consult-line (orderless).
+  ;; orderless-smart-case is disabled in .orderless.el, so these
+  ;; variables decide case-sensitivity instead.
+  (completion-ignore-case t)
+  (read-file-name-completion-ignore-case t)
+)
 
 (require 'my-global-set-key)
 
