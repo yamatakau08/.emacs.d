@@ -231,6 +231,7 @@
 
 (require '.consult-dir)
 (require '.corfu)
+(require '.cape)
 
 ;(require '.affe)
 (require '.wgrep)
