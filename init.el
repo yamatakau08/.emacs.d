@@ -230,6 +230,7 @@
 (require '.embark)
 
 (require '.consult-dir)
+(require '.corfu)
 
 ;(require '.affe)
 (require '.wgrep)
@@ -309,32 +310,3 @@
 (require '.my-modus-themes)
 
 (provide 'init)
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(package-archives
-   '(("org" . "https://orgmode.org/elpa/")
-     ("melpa" . "https://melpa.org/packages/")
-     ("gnu" . "https://elpa.gnu.org/packages/")))
- '(package-check-signature nil)
- '(package-vc-selected-packages
-   '((instant-maximized-window :url
-			       "https://github.com/blue0513/instant-maximized-window")
-     (gemini-cli :url "https://github.com/linchen2chris/gemini-cli.el")
-     (eat :url "https://codeberg.org/akib/emacs-eat")
-     (ssl :url "https://github.com/wanderlust/wanderlust" :lisp-dir
-	  "utils")))
- '(request-curl
-   (cond
-    ((eq system-type 'windows-nt)
-     (let ((curl "c:/winbin/curl-win64-mingw/bin/curl.exe"))
-       (if (executable-find curl) curl "curl")))
-    (t "curl"))))
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- )
